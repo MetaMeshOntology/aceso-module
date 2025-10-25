@@ -51,7 +51,7 @@ Contributions are welcome! Please open issues or submit pull requests via GitHub
 ## 📬 Contact
 
 To get involved or reach out to the maintainers, join our [Slack Workspace](https://metameshontology.slack.com).  
-You can directly join the ACESO discussion channel here: [#aceso-module](https://metameshontology.slack.com/archives/C09NHFV7813).
+You can directly join the ACESO discussion channel here: [#aceso-module](https://metameshontology.slack.com/archives/C09NHFV7813).  
 Maintained by the [Meta Mesh Ontology Team](https://github.com/MetaMeshOntology).
 
 ---
