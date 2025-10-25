@@ -1,5 +1,4 @@
-# ACESO Ontology Module 
-### Meta Mesh Ontology (MMO)
+# ACESO Ontology MMO Module
 
 The **ACESO Ontology Module** is a domain-specific extension of the [Meta Mesh Ontology (MMO)](https://github.com/MetaMeshOntology/meta-mesh-ontology). It focuses on the semantic representation of healing processes, therapeutic interventions, recovery dynamics, and protective psychosocial factors in the context of mental and clinical health. The module is based on the [Core Domain Framework (CDF)](https://github.com/MetaMeshOntology/core-domain-framework) and fully aligns with the architectural and ontological principles of the MMO system.
 
