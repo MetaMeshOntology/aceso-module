@@ -44,7 +44,7 @@
     </foaf:Person>
 
     <!-- Declares the ACESO integration as a formal MMO ontology module. -->
-    <!-- Enables modular reuse and refinement of ToDo concepts. -->
+    <!-- Enables modular reuse and refinement of adverse childhood experience concepts. -->
     <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/aceso">
         <rdfs:label>Adverse Childhood Experiences Ontology (ACESO) Integration Module</rdfs:label>
         <mmo:hasDomain>adverse childhood experiences</mmo:hasDomain>

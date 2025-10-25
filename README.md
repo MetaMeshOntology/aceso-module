@@ -1,6 +1,6 @@
 # ACESO Ontology Module – Meta Mesh Ontology (MMO)
 
-The **ACESO Ontology Module** is a domain-specific extension of the [Meta Mesh Ontology (MMO)](https://github.com/MetaMeshOntology/meta-mesh-ontology), dedicated to representing structured knowledge related to healing processes, therapeutic interventions, recovery dynamics, and protective psychosocial factors in clinical and mental health contexts. The module builds upon the [Core Domain Framework (CDF)](https://github.com/MetaMeshOntology/core-domain-framework) and follows the overall architectural principles of the MMO system.
+The **ACESO Ontology Module** is a domain-specific extension of the [Meta Mesh Ontology (MMO)](https://github.com/MetaMeshOntology/meta-mesh-ontology). It focuses on the semantic representation of healing processes, therapeutic interventions, recovery dynamics, and protective psychosocial factors in the context of mental and clinical health. The module is based on the [Core Domain Framework (CDF)](https://github.com/MetaMeshOntology/core-domain-framework) and fully aligns with the architectural and ontological principles of the MMO system.
 
 ## 🔍 Purpose and Scope
 
@@ -41,9 +41,8 @@ If you use this ontology module in your work, please cite:
 
 > Meta Mesh Ontology – ACESO Module  
 > Version 1.0.0 (2025-09-20)  
-> MetaMeshOntology GitHub Organization  
+> MetaMeshOntology GitHub  
 > [https://github.com/MetaMeshOntology/aceso-module](https://github.com/MetaMeshOntology/aceso-module)  
-> DOI: [Insert Zenodo DOI once available]
 
 ## 🛠 Contributing
 
@@ -52,6 +51,7 @@ Contributions are welcome! Please open issues or submit pull requests via GitHub
 ## 📬 Contact
 
 To get involved or reach out to the maintainers, join our [Slack Workspace](https://metameshontology.slack.com).  
+You can directly join the ACESO discussion channel here: [#aceso-module](https://metameshontology.slack.com/archives/C09NHFV7813).
 Maintained by the [Meta Mesh Ontology Team](https://github.com/MetaMeshOntology).
 
 ---
