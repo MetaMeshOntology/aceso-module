@@ -9,23 +9,26 @@
     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
     xmlns:aceso="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso"
     xmlns:skos="http://www.w3.org/2004/02/skos/core#"
-    xmlns:obo="http://purl.obolibrary.org/obo/"
     xmlns:mmo="http://purl.org/mit/mmo#">
 
     <!-- Metadata block describing the ACESO ontology module and its publication details. -->    
     <!-- Contains versioning, licensing, authorship and rights declarations. -->
     <owl:Ontology rdf:about="http://purl.org/mit/mmo/modules/aceso">
-        <obo:IAO_0000115 rdf:resource="http://purl.obolibrary.org/obo/iao.owl"/>
         <dc:title>ACESO Ontology Module for Meta Mesh Ontology</dc:title>
+        <dc:description xml:lang="en">
+            This module integrates selected concepts from the ACESO ontology into the Meta Mesh Ontology.
+            It supports reasoning-compatible classification while preserving original semantic context.
+        </dc:description>
+        <dc:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:title>ACESO Ontology Module for Meta Mesh Ontology</dcterms:title>
         <dcterms:contributor>Dr. Rogério Blitz</dcterms:contributor>
         <dcterms:creator rdf:resource="https://orcid.org/0000-0002-4505-4593"/>
         <dcterms:created>2025-05-07</dcterms:created>
-        <dcterms:modified>2025-10-09</dcterms:modified>
-        <dcterms:hasVersion>0.1.2</dcterms:hasVersion>
+        <dcterms:modified>2025-10-30</dcterms:modified>
+        <dcterms:hasVersion>1.0.0</dcterms:hasVersion>
         <dcterms:isVersionOf rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
-        <!--<dcterms:issued>2025-XX-XX</dcterms:issued>-->
-        <dcterms:license rdf:resource="https://opensource.org/licenses/MIT"/>
+        <dcterms:issued>2025-10-30</dcterms:issued>
+        <dcterms:license rdf:resource="https://creativecommons.org/licenses/by/4.0/"/>
         <dcterms:publisher>Dr. Rogério Blitz</dcterms:publisher>
         <dcterms:rights>This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0).</dcterms:rights>
         <dcterms:rightsHolder>Dr. Rogério Blitz</dcterms:rightsHolder>
@@ -34,7 +37,7 @@
             This module integrates selected concepts from the ACESO ontology into the Meta Mesh Ontology.
             It supports reasoning-compatible classification while preserving original semantic context.
         </rdfs:comment>
-        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">0.1.2</owl:versionInfo>
+        <owl:versionInfo rdf:datatype="http://www.w3.org/2001/XMLSchema#string">1.0.0</owl:versionInfo>
         <skos:changeNote rdf:resource="https://www.w3.org/2009/08/skos-reference/skos.html"/>
     </owl:Ontology>
 
@@ -42,21 +45,26 @@
     <foaf:Person rdf:about="https://orcid.org/0000-0002-4505-4593">
         <foaf:name>Dr. Rogério Blitz</foaf:name>
     </foaf:Person>
+    <rdf:Description rdf:about="https://orcid.org/0000-0002-4505-4593">
+        <rdfs:label xml:lang="en">Dr. Rogério Blitz</rdfs:label>
+        <rdfs:comment xml:lang="en">Ontology creator identified via ORCID.</rdfs:comment>
+    </rdf:Description>
 
     <!-- Declares the ACESO integration as a formal MMO ontology module. -->
     <!-- Enables modular reuse and refinement of adverse childhood experience concepts. -->
-    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/aceso">
+    <mmo:OntologyModule rdf:about="http://purl.org/mit/mmo/modules/aceso#Module">
         <rdfs:label>Adverse Childhood Experiences Ontology (ACESO) Integration Module</rdfs:label>
-        <mmo:hasDomain>adverse childhood experiences</mmo:hasDomain>
-        <mmo:isBFOCompliant xsd:datatype="xsd:boolean">true</mmo:isBFOCompliant>
         <mmo:hasScope>specific</mmo:hasScope>
         <mmo:hasUseCasee>Integration of ACESO concepts into the MMO</mmo:hasUseCasee>
-        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#LNC/LP231633-1"/>
+        <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#LP231633-1"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#Lived_with_Parent_or_Guardian_who_Died"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#Mental_Illness_In_Household"/>
         <mmo:definesClass rdf:resource="http://purl.org/mit/mmo/modules/aceso#Has_Been_Physically_Abused"/>
     </mmo:OntologyModule>
+    <rdf:Description rdf:about="http://purl.org/mit/mmo/modules/aceso#Module">
+        <mmo:isBFOCompliant>true</mmo:isBFOCompliant>
+    </rdf:Description>
 
     <!-- Describes the lack of emotional support or affirmation during childhood. -->
     <!-- Considered a form of neglect with lasting psychological effects. -->
@@ -65,10 +73,10 @@
         <rdfs:comment>Lack of emotional care or validation experienced during childhood.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Neglect"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialCondition"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso#Module"/>
         <mmo:hasSource>ACESO</mmo:hasSource>
         <dcterms:source>ACESO Concept LP231633-1</dcterms:source>
-        <owl:equivalentClass rdf:resource="aceso:LP231633-1"/>
+        <skos:exactMatch rdf:resource="aceso:LP231633-1"/>
     </owl:Class>
 
     <!-- Captures discriminatory childhood experiences based on identity attributes. -->
@@ -78,10 +86,10 @@
         <rdfs:comment>Childhood experience of exclusion or harm based on identity-related attributes.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Adverse_Childhood_Experiences"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialCondition"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso#Module"/>
         <mmo:hasSource>ACESO</mmo:hasSource>
         <dcterms:source>ACESO Concept Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion</dcterms:source>
-        <owl:equivalentClass rdf:resource="aceso:Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion"/>
+        <skos:exactMatch rdf:resource="aceso:Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion"/>
     </owl:Class>
 
     <!-- Records the death of a parent or guardian during a child's upbringing. -->
@@ -91,10 +99,10 @@
         <rdfs:comment>Childhood experience involving the death of a primary caregiver.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Adverse_Childhood_Experiences"/>
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialProcess"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso#Module"/>
         <mmo:hasSource>ACESO</mmo:hasSource>
         <dcterms:source>ACESO Concept Lived_with_Parent_or_Guardian_who_Died</dcterms:source>
-        <owl:equivalentClass rdf:resource="aceso:Lived_with_Parent_or_Guardian_who_Died"/>
+        <skos:exactMatch rdf:resource="aceso:Lived_with_Parent_or_Guardian_who_Died"/>
     </owl:Class>
 
     <!-- Describes living with a caregiver affected by mental illness. -->
@@ -104,10 +112,10 @@
         <rdfs:comment>Childhood exposure to a mentally ill household member, impacting well-being.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Household_Challenges"/>    
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialCondition"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso#Module"/>
         <mmo:hasSource>ACESO</mmo:hasSource>
         <dcterms:source>ACESO Concept Mental_Illness_In_Household</dcterms:source>
-        <owl:equivalentClass rdf:resource="aceso:Mental_Illness_In_Household"/>
+        <skos:exactMatch rdf:resource="aceso:Mental_Illness_In_Household"/>
     </owl:Class>
 
     <!-- Records experiences of physical abuse during childhood. -->
@@ -117,10 +125,10 @@
         <rdfs:comment>Childhood experience involving direct physical harm by a caregiver or other person.</rdfs:comment>
         <mmo:hasExternalParent rdf:resource="http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Social_Determinant_of_Health"/>       
         <mmo:isConstantRefinementOf rdf:resource="http://purl.org/mit/mmo/cdf#SocialProcess"/>
-        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso"/>
+        <mmo:isPartOfModule rdf:resource="http://purl.org/mit/mmo/modules/aceso#Module"/>
         <mmo:hasSource>ACESO</mmo:hasSource>
         <dcterms:source>ACESO Concept Has_Been_Physically_Abused</dcterms:source>
-        <owl:equivalentClass rdf:resource="aceso:Has_Been_Physically_Abused"/>
+        <skos:exactMatch rdf:resource="aceso:Has_Been_Physically_Abused"/>
     </owl:Class>
 
 </rdf:RDF>
