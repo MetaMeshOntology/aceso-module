@@ -1,0 +1,102 @@
+@prefix dc: <http://purl.org/dc/elements/1.1/> .
+
+@prefix dcterms: <http://purl.org/dc/terms/> .
+
+@prefix foaf: <http://xmlns.com/foaf/0.1/> .
+
+@prefix mmo: <http://purl.org/mit/mmo#> .
+
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+
+@prefix skos: <http://www.w3.org/2004/02/skos/core#> .
+
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<http://purl.org/mit/mmo/modules/aceso> a owl:Ontology ;
+    rdfs:label "ACESO Ontology Module" ;
+ dc:description "This module integrates selected concepts from the ACESO ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context."@en ;
+ dc:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dc:title "ACESO Ontology Module for Meta Mesh Ontology" ;
+ dcterms:contributor "Dr. Rogério Blitz" ;
+ dcterms:created "2025-05-07" ;
+ dcterms:creator <https://orcid.org/0000-0002-4505-4593> ;
+ dcterms:hasVersion "1.0.0" ;
+ dcterms:isVersionOf <http://purl.org/mit/mmo/modules/aceso> ;
+ dcterms:issued "2025-10-30" ;
+ dcterms:license <https://creativecommons.org/licenses/by/4.0/> ;
+ dcterms:modified "2025-10-30" ;
+ dcterms:publisher "Dr. Rogério Blitz" ;
+ dcterms:rights "This work is licensed under the Creative Commons Attribution 4.0 International License (CC BY 4.0)." ;
+ dcterms:rightsHolder "Dr. Rogério Blitz" ;
+ dcterms:title "ACESO Ontology Module for Meta Mesh Ontology" ;
+    rdfs:comment "This module integrates selected concepts from the ACESO ontology into the Meta Mesh Ontology. It supports reasoning-compatible classification while preserving original semantic context." ;
+    owl:versionInfo "1.0.0"^^xsd:string ;
+    skos:changeNote <https://www.w3.org/2009/08/skos-reference/skos.html> .
+
+<http://purl.org/mit/mmo/modules/aceso#Has_Been_Physically_Abused> a owl:Class ;
+    rdfs:label "Has_Been_Physically_Abused" ;
+ dcterms:source "ACESO Concept Has_Been_Physically_Abused" ;
+    mmo:hasExternalParent <http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Social_Determinant_of_Health> ;
+    mmo:hasSource "ACESO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#SocialProcess> ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/aceso#Module> ;
+    rdfs:comment "Childhood experience involving direct physical harm by a caregiver or other person." ;
+    skos:exactMatch <aceso:Has_Been_Physically_Abused> .
+
+<http://purl.org/mit/mmo/modules/aceso#LP231633-1> a owl:Class ;
+    rdfs:label "Emotional Neglect" ;
+ dcterms:source "ACESO Concept LP231633-1" ;
+    mmo:hasExternalParent <http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Neglect> ;
+    mmo:hasSource "ACESO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#SocialCondition> ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/aceso#Module> ;
+    rdfs:comment "Lack of emotional care or validation experienced during childhood." ;
+    skos:exactMatch <aceso:LP231633-1> .
+
+<http://purl.org/mit/mmo/modules/aceso#Lived_with_Parent_or_Guardian_who_Died> a owl:Class ;
+    rdfs:label "Lived_with_Parent_or_Guardian_who_Died" ;
+ dcterms:source "ACESO Concept Lived_with_Parent_or_Guardian_who_Died" ;
+    mmo:hasExternalParent <http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Adverse_Childhood_Experiences> ;
+    mmo:hasSource "ACESO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#SocialProcess> ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/aceso#Module> ;
+    rdfs:comment "Childhood experience involving the death of a primary caregiver." ;
+    skos:exactMatch <aceso:Lived_with_Parent_or_Guardian_who_Died> .
+
+<http://purl.org/mit/mmo/modules/aceso#Mental_Illness_In_Household> a owl:Class ;
+    rdfs:label "Mental_Illness_In_Household" ;
+ dcterms:source "ACESO Concept Mental_Illness_In_Household" ;
+    mmo:hasExternalParent <http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Household_Challenges> ;
+    mmo:hasSource "ACESO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#SocialCondition> ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/aceso#Module> ;
+    rdfs:comment "Childhood exposure to a mentally ill household member , impacting well-being." ;
+    skos:exactMatch <aceso:Mental_Illness_In_Household> .
+
+<http://purl.org/mit/mmo/modules/aceso#Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion> a owl:Class ;
+    rdfs:label "Suffered from Discrimination because of Race_Sexual_Orientation_Place_of_Birth_Disability or Religion" ;
+ dcterms:source "ACESO Concept Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion" ;
+    mmo:hasExternalParent <http://www.semanticweb.org/cbmi/ontologies/2018/10/aceso#Adverse_Childhood_Experiences> ;
+    mmo:hasSource "ACESO" ;
+    mmo:isConstantRefinementOf <http://purl.org/mit/mmo/cdf#SocialCondition> ;
+    mmo:isPartOfModule <http://purl.org/mit/mmo/modules/aceso#Module> ;
+    rdfs:comment "Childhood experience of exclusion or harm based on identity-related attributes." ;
+    skos:exactMatch <aceso:Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion> .
+
+<https://orcid.org/0000-0002-4505-4593> a foaf:Person ;
+    rdfs:label "Dr. Rogério Blitz"@en ;
+    rdfs:comment "Ontology creator identified via ORCID."@en ;
+ foaf:name "Dr. Rogério Blitz" .
+
+<http://purl.org/mit/mmo/modules/aceso#Module> a mmo:OntologyModule ;
+    rdfs:label "Adverse Childhood Experiences Ontology (ACESO) Integration Module" ;
+    mmo:definesClass <http://purl.org/mit/mmo/modules/aceso#Has_Been_Physically_Abused> ,
+ <http://purl.org/mit/mmo/modules/aceso#LP231633-1> ,
+ <http://purl.org/mit/mmo/modules/aceso#Lived_with_Parent_or_Guardian_who_Died> ,
+ <http://purl.org/mit/mmo/modules/aceso#Mental_Illness_In_Household> ,
+ <http://purl.org/mit/mmo/modules/aceso#Suffered_From_Discrimination_Because_of_Race_Sexual_Orientation_Place_of_Birth_Disability_or_Religion> ;
+    mmo:hasScope "specific" ;
+    mmo:hasUseCasee "Integration of ACESO concepts into the MMO" ;
+    mmo:isBFOCompliant "true" .
